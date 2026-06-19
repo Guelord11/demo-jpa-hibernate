@@ -1,0 +1,4 @@
+jakarta.persistence.jdbc.driver=org.postgresql.Driver
+jakarta.persistence.jdbc.url=jdbc:postgresql://localhost:5432/jpa_demo_db
+jakarta.persistence.jdbc.user=YOUR_DB_USER
+jakarta.persistence.jdbc.password=YOUR_DB_PASSWORD
